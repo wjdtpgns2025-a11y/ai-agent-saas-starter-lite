@@ -17,12 +17,16 @@ same loop switches to live models. Deploy to Vercel with `next build` as-is.
 
 ## Demo & screenshots
 
-- **Live demo:** `[DEMO_URL]` — deploy your own copy to Vercel in one minute (see below) or run `npm run dev` and open `/playground`.
-- **Hero screenshot:** `[SCREENSHOT_LANDING]` — landing page with the Playground mock and Lite badge.
-- **Playground screenshot:** `[SCREENSHOT_PLAYGROUND]` — `What is 149 * 23?` streaming a real `calculator` tool call with `−2 credits` and the demo wallet at `98 / 100`.
-- **Recording (15s):** `[GIF_URL]` — open Playground → click a starter prompt → tool card runs → credit meter ticks down.
+- **Live demo:** **https://ai-agent-saas-starter-lite.vercel.app/playground** — Demo Simulation Mode, no API key needed.
+- **Try it:** open the Playground → click a starter prompt such as `What is 149 * 23?` → the simulator streams a preamble, runs a real `calculator` tool call, and the demo credit meter ticks down from `100` to `98`.
 
-*(Replace the placeholders above when you publish your deployment.)*
+**Landing page** — hero, Playground mock and Lite · MIT badge
+
+![AgentBase Lite landing page](docs/screenshots/landing.png)
+
+**Playground** — `What is 149 * 23?` streamed with a real `calculator` tool call (`−2 credits`, demo wallet at `98 / 100`)
+
+![AgentBase Lite Playground running the calculator tool call](docs/screenshots/playground.png)
 
 ---
 
@@ -100,17 +104,15 @@ No database, no migrations, no login. The only browser state is the demo wallet 
 
 ## Deploy to Vercel
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yourname/ai-agent-saas-starter-lite)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/wjdtpgns2025-a11y/ai-agent-saas-starter-lite)
 
-*Deploy screenshot placeholder:* `[SCREENSHOT_VERCEL_DEPLOY]`
-
-1. Push this repo to GitHub.
+1. Push this repo to GitHub (or fork [wjdtpgns2025-a11y/ai-agent-saas-starter-lite](https://github.com/wjdtpgns2025-a11y/ai-agent-saas-starter-lite)).
 2. Import it in Vercel — the Next.js preset is detected automatically (`next build`).
 3. (Optional) add environment variables in **Project → Settings → Environment Variables**:
    `OPENAI_API_KEY`, `NEXT_PUBLIC_APP_NAME`. With no variables the deployed demo runs in Demo Simulation Mode.
 4. Deploy. That's it — no database, storage or serverless caveats.
 
-> Tip: after deploying, replace `[DEMO_URL]` in this README and the Vercel button's `repository-url` with your own links.
+> Tip: once you deploy your own copy, update the live-demo link at the top of this README and the Vercel button's `repository-url` to point at your fork.
 
 ---
 
