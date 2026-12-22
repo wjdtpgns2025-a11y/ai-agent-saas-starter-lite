@@ -501,7 +501,7 @@ data: {"type":"done","steps":2,"creditsDeducted":2,"stopReason":"end_turn"}`}
                 'Full dashboard: credit meter, 14-day chart, usage table, notes',
                 'Polar checkout, signed webhooks, credit packs & customer portal',
                 'Postgres migration, Vercel/Turso deploy & GitHub fulfillment guides',
-                '64 Vitest tests · 7 days no-questions refund',
+                '64 Vitest tests across 7 suites',
               ].map((item) => (
                 <li key={item} className="flex items-start gap-2">
                   <CheckIcon className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
@@ -521,7 +521,7 @@ data: {"type":"done","steps":2,"creditsDeducted":2,"stopReason":"end_turn"}`}
             </a>
             <p className="mt-3 flex items-center justify-center gap-1.5 text-center text-xs text-slate-500">
               <KeyIcon className="h-3.5 w-3.5" />
-              Secure checkout by Polar · instant access · 7-day refund
+              Secure checkout by Polar · instant download
             </p>
           </div>
         </div>
