@@ -60,7 +60,7 @@ spend on metering, quotas, auth, dashboards and billing.
 
 **Need metering, quotas, auth and Polar billing already wired?**
 👉 **[Get the Pro edition — $149](https://buy.polar.sh/polar_cl_vl4gcTXKC1vkJriLz354IZm8V5RwCBeFKnAQo44kYga)**
-*(7-day no-questions refund · instant access · lifetime updates)*
+*(instant access · lifetime updates)*
 
 ---
 
